@@ -1,0 +1,6 @@
+numpy==2.5.1
+pandas==2.3.3
+plotly==6.5.0
+streamlit==1.52.2
+pytest==9.0.2
+
