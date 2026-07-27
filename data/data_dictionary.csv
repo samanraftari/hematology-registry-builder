@@ -1,0 +1,25 @@
+Variable,Role,Type,Unit or coding,Quality rule
+synthetic_record_id,Synthetic row identifier,Text,SYN-####,Required and unique
+synthetic_name,Synthetic privacy-demo identifier,Text,Fictitious,Exclude from safe export
+synthetic_phone,Synthetic privacy-demo identifier,Text,Fictitious,Exclude from safe export
+diagnosis_raw,Source diagnosis,Text,Legacy labels,Preserve unchanged
+diagnosis_standard,Derived diagnosis,Category,Controlled vocabulary,Map or flag for review
+sex_raw,Source sex value,Text,Legacy labels,Preserve unchanged
+sex_standard,Derived sex category,Category,Male/Female/Unknown,Map or flag for review
+age_years,Age at record event,Number,Years,Expected range 0-110
+sample_date_raw,Source date,Text,Jalali or Gregorian,Preserve unchanged
+date_calendar,Declared calendar,Category,Jalali/Gregorian,Required for transparent conversion
+sample_date_iso,Derived ISO date,Date,YYYY-MM-DD,Validated or converted
+wbc_value,Source white blood cell count,Number,As recorded,Preserve unchanged
+wbc_unit,Source WBC unit,Text,x10^9/L or /uL,Recognized unit required
+wbc_x10e9_l,Standardized WBC,Number,x10^9/L,Converted transparently
+hemoglobin_value,Source hemoglobin,Number,As recorded,Preserve unchanged
+hemoglobin_unit,Source hemoglobin unit,Text,g/dL or g/L,Recognized unit required
+hemoglobin_g_dl,Standardized hemoglobin,Number,g/dL,Converted transparently
+platelets_value,Source platelet count,Number,As recorded,Preserve unchanged
+platelets_unit,Source platelet unit,Text,x10^9/L or /uL,Recognized unit required
+platelets_x10e9_l,Standardized platelets,Number,x10^9/L,Converted transparently
+fish_result,Synthetic FISH summary,Text,Synthetic teaching labels,Optional
+iscn_karyotype,Synthetic karyotype,Text,Synthetic teaching notation,Optional
+record_quality_score,Derived quality indicator,Number,0-100,Transparent deductions
+
